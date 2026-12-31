@@ -22,7 +22,7 @@ public class Reservation {
 
     /** Deux réservations qui se suivent (fin de l'une = début de l'autre) ne se chevauchent pas. */
     public boolean chevauche(Reservation autre) {
-        return salle.equals(autre.salle) && debut.isBefore(autre.fin) && autre.debut.isBefore(fin);
+        return salle.equals(autre.salle) && !debut.isAfter(autre.fin) && autre.debut.isBefore(fin);
     }
 
     @Override

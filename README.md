@@ -10,3 +10,5 @@ Le projet original du TP Azure Pipelines n'étant pas disponible, ce code est un
 mvn -B -ntp clean verify
 java -jar target/roombook-api-1.0.0-SNAPSHOT.jar
 ```
+
+TP CI/CD - Module DevOps
